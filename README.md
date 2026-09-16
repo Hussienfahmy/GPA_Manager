@@ -16,6 +16,11 @@ A GPA tracker for Android — grade calculation, semester history, and predictiv
        alt="Get it on Google Play"
        height="64"/>
 </a>
+<a href="https://apps.apple.com/us/app/gpa-manager/id6806832048">
+  <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us"
+       alt="Download on the App Store"
+       height="64"/>
+</a>
 
 <br/>
 <br/>
