@@ -11,11 +11,24 @@ A GPA tracker for Android — grade calculation, semester history, and predictiv
 [![Compose](https://img.shields.io/badge/Jetpack%20Compose-Material%203-4285F4?logo=jetpackcompose&logoColor=white)](https://developer.android.com/jetpack/compose)
 [![License](https://img.shields.io/badge/license-Proprietary-red)](#license)
 
-<a href="https://play.google.com/store/apps/details?id=com.hussienFahmy.myGpaManager&hl=en">
-  <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
-       alt="Get it on Google Play"
-       height="64"/>
-</a>
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td align="center" valign="middle">
+      <a href="https://play.google.com/store/apps/details?id=com.hussienFahmy.myGpaManager&hl=en">
+        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png"
+             alt="Get it on Google Play"
+             height="64"/>
+      </a>
+    </td>
+    <td align="center" valign="middle">
+      <a href="https://apps.apple.com/us/app/gpa-manager/id6806832048">
+        <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us"
+             alt="Download on the App Store"
+             height="64"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br/>
 <br/>
