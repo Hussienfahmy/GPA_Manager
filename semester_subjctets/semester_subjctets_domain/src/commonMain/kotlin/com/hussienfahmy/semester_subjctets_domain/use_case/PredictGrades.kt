@@ -57,6 +57,11 @@ class PredictGrades(
                     UiText.Resource(Res.string.above_max)
                 )
 
+            if (activeGrades.value.isEmpty())
+                return@withContext Result.Failed(
+                    UiText.Resource(Res.string.err_calculation_failed_please_select_grade)
+                )
+
             // -------------- PREPARE ----------------//
             val strippedSubjectsWithGrades =
                 stripAssignedGradesIfNotFixed(subjectWithAssignedGrades)
@@ -140,7 +145,8 @@ class PredictGrades(
     ) = list.map { subject ->
         val grade = subject.assignedGrade
         if (grade == null) {
-            subject.copy(assignedGrade = activeGrades.minBy { it.points })
+            val lowestGrade = activeGrades.minByOrNull { it.points } ?: return@map subject
+            subject.copy(assignedGrade = lowestGrade)
         } else {
             subject
         }
